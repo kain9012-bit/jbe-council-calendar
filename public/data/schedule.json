@@ -3116,19 +3116,11 @@
    "posted": "2026-09-10"
   }
  ],
- "generated": "2026-12-25T00:54+09:00",
- "lastSuccess": "2026-12-25T00:54+09:00",
+ "generated": "2026-12-25T15:56+09:00",
+ "lastSuccess": "2026-12-25T15:56+09:00",
  "health": {
-  "checked": "2026-12-25T12:22+09:00",
-  "status": "fail",
-  "items": [
-   {
-    "level": "fail",
-    "area": "월간 의사일정",
-    "msg": "접속 실패 (<urlopen error timed out>)",
-    "link": "https://www.jbstatecouncil.jeonbuk.kr/jbassem/scheduleMonth",
-    "notify": true
-   }
-  ]
+  "checked": "2026-12-25T15:56+09:00",
+  "status": "ok",
+  "items": []
  }
 }
